@@ -1,0 +1,7 @@
+venv
+.vscode
+__pycache__
+*.pyc
+next_word_lstm.h5
+tokenizer.pickle
+hamlet.txt
